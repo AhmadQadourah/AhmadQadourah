@@ -1,12 +1,12 @@
-<a href="https://www.ahmadq.dev/en">
+<a href="www.ahmadqadoura.com/en">
   <img src="assets/header.svg" width="100%" alt="Ahmad Qadoura, Senior Frontend & Platform Engineer, Founder of ATS Hiring & QRWindow" />
 </a>
 
 <p align="center">
-  <a href="https://www.ahmadq.dev/en"><b>ahmadq.dev</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.ahmadqadoura.com/en"><b>Portifolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/ahmad-qadoura/"><b>LinkedIn</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:ahmad.h.qadoura@gmail.com"><b>Email</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.ahmadq.dev/Ahmad_Qadoura_CV.pdf"><b>CV</b></a>
+  <a href="https://www.ahmadqadoura.com/Ahmad_Qadoura_CV.pdf"><b>CV</b></a>
 </p>
 
 <br />
@@ -27,7 +27,7 @@ Most of my production code lives in private repos, so here's the work, live:
 </p>
 
 <p align="center">
-  <sub>Full case studies → <a href="https://www.ahmadq.dev/en">ahmadq.dev</a></sub>
+  <sub>Full case studies → <a href="https://www.ahmadqadoura.com/en">ahmadq.dev</a></sub>
 </p>
 
 <br />
